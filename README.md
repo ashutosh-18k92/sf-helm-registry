@@ -38,21 +38,23 @@ helmCharts:
 ## Chart Structure
 
 ```
-api/
-├── Chart.yaml              # Chart metadata
-├── values.yaml             # Default values
-├── values.dev.yaml         # Development overrides
-├── values.stage.yaml       # Staging overrides
-├── values.prod.yaml        # Production overrides
-├── values.schema.json      # Values validation schema
-├── templates/
-│   ├── deployment.yaml
-│   ├── service.yaml
-│   ├── hpa.yaml
-│   ├── istioVirtualService.yaml
-│   ├── serviceAccount.yaml
-│   └── _helpers.tpl
-└── README.md
+sf-helm-registry/
+├── README.md               # Repository documentation
+├── SETUP_COMPLETE.md       # Setup instructions
+└── api/                    # API chart directory
+    ├── Chart.yaml          # Chart metadata (v0.1.0)
+    ├── values.yaml         # Default values
+    ├── values.dev.yaml     # Development overrides
+    ├── values.stage.yaml   # Staging overrides
+    ├── values.prod.yaml    # Production overrides
+    ├── values.schema.json  # Values validation
+    └── templates/
+        ├── deployment.yaml
+        ├── service.yaml
+        ├── hpa.yaml
+        ├── istioVirtualService.yaml
+        ├── serviceAccount.yaml
+        └── _helpers.tpl
 ```
 
 ## Versioning
