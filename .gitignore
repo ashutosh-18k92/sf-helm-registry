@@ -1,0 +1,20 @@
+# Helm chart dependencies
+charts/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Rendered templates (for testing)
+rendered/
+output/
