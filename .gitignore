@@ -1,6 +1,3 @@
-# Helm chart dependencies
-charts/
-
 # IDE
 .vscode/
 .idea/
